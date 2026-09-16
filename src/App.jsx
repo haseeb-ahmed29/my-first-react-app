@@ -4,8 +4,6 @@
 // import heroImg from './assets/hero.png'
 // import './App.css'
 
-import { BrowserRouter, Routes } from "react-router-dom";
-
 // function App() {
 //   const [count, setCount] = useState(0)
 
@@ -238,9 +236,11 @@ import { BrowserRouter, Routes } from "react-router-dom";
 // export default App;
 
 import { BrowserRouter,Route,Routes } from "react-router-dom";
-import Navbar from "./Components/navbar";
+import Navbar from "./Components/Navbar";
 import Contact from "./Pages/Contact";
 import About from "./Pages/About";
+import Home from "./Pages/Home";
+import Services from "./Pages/Services";
 
 
 
@@ -252,6 +252,7 @@ function App (){
       <Route path='/' element={<Home/>}/>    
       <Route path='/About' element={<About/>}/>   
       <Route path='/Contact' element={<Contact/>}/>   
+      <Route path='/Services' element={<Services/>}/>   
     </Routes>
     </BrowserRouter>
   )
