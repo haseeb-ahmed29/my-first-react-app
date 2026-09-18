@@ -1,21 +1,22 @@
 const cardStyle = {
-  border: '1px solid #35d457',
+  border: '1px solid #7c4dff',
+  backgroundColor: '#f3e5ff',
   padding: '15px',
   margin: '10px',
   borderRadius: '10px'
 };
 
 const titleStyle = {
-  color: '#1a73e8',
+  color: '#7c4dff',
   textAlign: 'center'
 };
 
 const subtitleStyle = {
-  color: '#333'
+  color: '#5c6bc0'
 };
 
 const paragraphStyle = {
-  color: '#555',
+  color: '#455a64',
   lineHeight: '1.5'
 };
 
