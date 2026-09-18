@@ -1,0 +1,17 @@
+.infoBox {
+  border: 1px solid #ff9800;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+  background-color: #fff7e6;
+}
+
+.infoTitle {
+  color: #e65100;
+  margin: 0 0 10px 0;
+}
+
+.infoMessage {
+  color: #333;
+  line-height: 1.5;
+}
